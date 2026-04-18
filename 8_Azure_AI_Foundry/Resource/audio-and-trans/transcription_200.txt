@@ -1,0 +1,200 @@
+1.wav	play  big star 
+2.wav	play  evil papagali 
+3.wav	watch  contact 
+4.wav	Watch  T 5 
+5.wav	find  breathworks and mindfulness 
+6.wav	find  codigo 
+7.wav	search the  marketplace  for  wells fargo 
+8.wav	search the  marketplace  for  titanic 
+9.wav	search the  store  for  west 
+10.wav	search the  store  for  the fire within 
+11.wav	search  blades of glory  in the  marketplace 
+12.wav	search  star wars the old republic  in the  marketplace 
+13.wav	search for  munich  in the  store 
+14.wav	search for  deadlight  in the  store 
+15.wav	find me  kelly green garden queen 
+16.wav	find me  microsoft office 
+17.wav	Listen to  Dude Looks Like A Lady 
+18.wav	listen to  tennis court 
+19.wav	search  subway surfer 
+20.wav	search  overwatch 
+21.wav	Play the song  blank space 
+22.wav	play the song  sugar 
+23.wav	 WWE picana 
+24.wav	 my home 
+25.wav	Play  sweet Caroline  .
+26.wav	Play  level 4027  .
+27.wav	cortana play  can i kick it 
+28.wav	cortana play  faith 
+29.wav	playing  seeing you 
+30.wav	playing  i love you 
+31.wav	hey cortana play  walk it out 
+32.wav	hey cortana play  jump into the fog 
+33.wav	i wanna hear  saturday night fever 
+34.wav	i wanna hear  holiday 
+35.wav	download  google classroom 
+36.wav	download  google photos 
+37.wav	turn off  happy hours 
+38.wav	turn off  five hours 
+39.wav	cortana can you play  let's 
+40.wav	cortana can you play  titanium 
+41.wav	play me  gabriel's oboe 
+42.wav	play me  strawberry fields forever 
+43.wav	start playing  unbreakable 
+44.wav	start playing  white as snow 
+45.wav	can you put can you play  just dance 2016 
+46.wav	can you put can you play  because he lives 
+47.wav	Cortana play  the year me a beat up  .
+48.wav	Cortana play  Jana gana Mana  .
+49.wav	hey cortana search  photoshop express 
+50.wav	hey cortana search  giant glory twenty sixteen advanced 
+51.wav	play  mind  please
+52.wav	play  photos  please
+53.wav	play  hellfire  for me
+54.wav	play  drive by  for me
+55.wav	play something like  hound dog 
+56.wav	play something like  paint it black 
+57.wav	play it  let it go 
+58.wav	play it  in the morning 
+59.wav	play song  wildfire 
+60.wav	play song  if i ever feel better 
+61.wav	Play the  Steve Harvey Morning Show 
+62.wav	play the  seven seas of rhye 
+63.wav	Download  Pandora app  .
+64.wav	download  show box  .
+65.wav	search for  five nights at freddy's 
+66.wav	search for  idc twenty seventeen 
+67.wav	can i listen to  long live 
+68.wav	can i listen to  someone like you 
+69.wav	i want to hear  party in the usa 
+70.wav	i want to hear  international love 
+71.wav	can you play  thrift shop 
+72.wav	can you play  tulapur know the moon from kids united 
+73.wav	 the avengers  .
+74.wav	 hot cock  .
+75.wav	 the office  episodes
+76.wav	 pinky and the brain  episodes
+77.wav	download  free   office three six five 
+78.wav	download  free   winzip 
+79.wav	play track  get home 
+80.wav	Play track  'Freebird' 
+81.wav	 slingbox  download
+82.wav	 office  download
+83.wav	Stop  fried rice 
+84.wav	Stop  elder scrolls 
+85.wav	Can you play  magic  ?
+86.wav	Can you play  gambling  ?
+87.wav	turn on  i wanna rock 
+88.wav	turn on  blue classic 
+89.wav	find  mtv  in the  store 
+90.wav	find  millennium  in the  store 
+91.wav	i wanna watch  family guy 
+92.wav	i wanna watch  spy kids 
+93.wav	cortana find  wheel of fortune 
+94.wav	cortana find  microsoft paint 
+95.wav	download  abg   free 
+96.wav	download  chrome   free 
+97.wav	please play  radio four 
+98.wav	please play  my favorite song 
+99.wav	cortana find me  xactimate 
+100.wav	cortana find me  one two three free solitaire 
+101.wav	put on  romeo and juliet 
+102.wav	Put on  Budget and Cents 
+103.wav	cortana download  minecraft 
+104.wav	cortana download  dropbox 
+105.wav	play some  nursery rhymes for kids 
+106.wav	play some  later 
+107.wav	play my  with you 
+108.wav	play my  ds 
+109.wav	play  it's my life  song
+110.wav	play  cola  song
+111.wav	hey cortana watch  cw 
+112.wav	hey cortana watch  big hero six 
+113.wav	i want to watch  eastenders 
+114.wav	i want to watch  bright 
+115.wav	resume  flag 
+116.wav	Resume  the flash 
+117.wav	play  hunter x hunter opening  tune
+118.wav	play  star wars theme  tune
+119.wav	i wanna play  lucky fish casino 
+120.wav	i wanna play  free cell 
+121.wav	open  league of legends 
+122.wav	open  gangnam style 
+123.wav	Search for  dead alive ickee bring dead  on  YouTube 
+124.wav	search for  salmo  on  youtube 
+125.wav	can you download  netflix one 
+126.wav	can you download  java 
+127.wav	Play  X  by.
+128.wav	Play  circles  by.
+129.wav	i want to hear the song  purple rain 
+130.wav	i want to hear the song  mean 
+131.wav	play play  the pretender 
+132.wav	play play  boogie 
+133.wav	can you play me  rolling in the deep 
+134.wav	can you play me  naruto o p fifteen 
+135.wav	play  kill the sun  by
+136.wav	play  the name of the game  by
+137.wav	go to  Madden 
+138.wav	go to  halo 
+139.wav	launch  smite 
+140.wav	launch  age of mythology extended 
+141.wav	hey cortana could you play  ghost of ratman 
+142.wav	hey cortana could you play  do it for the love 
+143.wav	hey cortana download  ampps 
+144.wav	hey cortana download  skype 
+145.wav	play  work  play
+146.wav	play  under the bridge  play
+147.wav	play  my songs know what you did in the dark light it up  single
+148.wav	play  jealous  single
+149.wav	could you play  some nights 
+150.wav	could you play  hello 
+151.wav	put  putlocker  on
+152.wav	put  lemon tree  on
+153.wav	repeat  hello 
+154.wav	repeat  trap queen 
+155.wav	play the  avengers theme  song
+156.wav	play the  apple  song
+157.wav	play  dragon  song for me
+158.wav	play  paper planes  song for me
+159.wav	let's play  rock paper scissors 
+160.wav	let's play  halo 
+161.wav	i want to listen to  tangled up in blue 
+162.wav	i want to listen to  midnight city 
+163.wav	play me a  music beat 
+164.wav	play me a  mahjong 
+165.wav	please  nobody's home 
+166.wav	please  stop crying your head out 
+167.wav	get me  bubble witch saga 
+168.wav	get me  google earth 
+169.wav	i would like to play  prison life 
+170.wav	i would like to play  candy crush saga 
+171.wav	hey cortana put on  cortana 
+172.wav	hey cortana put on  what does the foxy say 
+173.wav	pay  pendulum 
+174.wav	pay  star wars 
+175.wav	Please download  mean 
+176.wav	please download  itunes 
+177.wav	music play  its my life 
+178.wav	music play  time of your life 
+179.wav	play in the  achilles tendon 
+180.wav	play in the  aeroplane over the sea 
+181.wav	i want to play  you are my sunshine on the banjo 
+182.wav	i want to play  halo reach 
+183.wav	look up  teen titans go  .
+184.wav	look up  black and yellow  .
+185.wav	i wanna listen to  thrift shop 
+186.wav	i wanna listen to  don't say goodbye again 
+187.wav	play a song  between the buried and me 
+188.wav	play a song  party all night 
+189.wav	 good night  play
+190.wav	 rather be  play
+191.wav	can you please play  with me 
+192.wav	can you please play  waves 
+193.wav	 itunes  downloads
+194.wav	 tmc kodi  downloads
+195.wav	stop playing  chocolate 
+196.wav	stop playing  love me like you do 
+197.wav	Watch  Disney junior  .
+198.wav	Watch  today  .
+199.wav	can you play the  best day of my life 
+200.wav	can you play the  best of the allman brothers 
